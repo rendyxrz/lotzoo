@@ -1,0 +1,1 @@
+<img src="{{ asset('image/remove logo.png') }}" alt="logo" style="width: 300px; height: 300px;">
